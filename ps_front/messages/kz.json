@@ -1,0 +1,47 @@
+{
+  "common": {
+    "logo": "Бірге Жалға",
+    "search": "Іздеу",
+    "cart": "Себет",
+    "notifications": "Хабарландырулар",
+    "signIn": "Кіру"
+  },
+  "nav": {
+    "home": "Басты",
+    "catalog": "Каталог",
+    "howItWorks": "Қалай жұмыс істейді",
+    "contacts": "Байланыстар"
+  },
+  "hero": {
+    "title": "Сізге қажет нәрсені жалға алыңыз",
+    "subtitle": "Ауданыңыздағы адамдардан заттарды табып, жалға алыңыз",
+    "addressPlaceholder": "Мекенжайыңызды енгізіңіз",
+    "selectLocation": "Картадан орынды таңдаңыз"
+  },
+  "mapModal": {
+    "title": "Орынды таңдаңыз",
+    "cancel": "Болдырмау",
+    "confirm": "Растау"
+  },
+  "products": {
+    "availableToday": "Бүгінгі күні қолжетімді",
+    "outOfStock": "Қоймада жоқ",
+    "fewLeft": "Аз қалды",
+    "inStock": "Қоймада бар",
+    "perDay": "күніне",
+    "deposit": "Депозит",
+    "view": "Қарау"
+  },
+  "userMenu": {
+    "orders": "Менің тапсырыстарым",
+    "receipts": "Түбіртектер",
+    "settings": "Баптаулар",
+    "logout": "Шығу"
+  },
+  "productGrid": {
+    "EverythingIsLoaded": "Барлық өнімдер жүктелді",
+    "LoadingMoreProducts": "Қосымша өнімдер жүктелуде",
+    "ErrorLoadingProducts": "Өнімдерді жүктеу қатесі"
+  }
+}
+

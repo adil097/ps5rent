@@ -1,0 +1,47 @@
+{
+  "common": {
+    "logo": "Birge Rent",
+    "search": "Search",
+    "cart": "Shopping cart",
+    "notifications": "Notifications",
+    "signIn": "Sign In"
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "howItWorks": "How It Works",
+    "contacts": "Contacts"
+  },
+  "hero": {
+    "title": "Rent Everything You Need",
+    "subtitle": "Find and rent items from people in your area",
+    "addressPlaceholder": "Enter your address",
+    "selectLocation": "Select location on map"
+  },
+  "mapModal": {
+    "title": "Select Location",
+    "cancel": "Cancel",
+    "confirm": "Confirm"
+  },
+  "products": {
+    "availableToday": "Available Today",
+    "outOfStock": "Out of Stock",
+    "fewLeft": "Few Left",
+    "inStock": "In Stock",
+    "perDay": "per day",
+    "deposit": "Deposit",
+    "view": "View"
+  },
+  "userMenu": {
+    "orders": "My Orders",
+    "receipts": "Receipts",
+    "settings": "Settings",
+    "logout": "Logout"
+  },
+  "productGrid": {
+    "EverythingIsLoaded": "Everything is loaded",
+    "LoadingMoreProducts": "Loading more products...",
+    "ErrorLoadingProducts": "Error loading products"
+  }
+}
+

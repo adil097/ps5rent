@@ -1,0 +1,47 @@
+{
+  "common": {
+    "logo": "Бирге Аренда",
+    "search": "Поиск",
+    "cart": "Корзина",
+    "notifications": "Уведомления",
+    "signIn": "Войти"
+  },
+  "nav": {
+    "home": "Главная",
+    "catalog": "Каталог",
+    "howItWorks": "Как это работает",
+    "contacts": "Контакты"
+  },
+  "hero": {
+    "title": "Арендуйте все, что нужно",
+    "subtitle": "Найдите и арендуйте вещи у людей в вашем районе",
+    "addressPlaceholder": "Введите ваш адрес",
+    "selectLocation": "Выберите местоположение на карте"
+  },
+  "mapModal": {
+    "title": "Выберите местоположение",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить"
+  },
+  "products": {
+    "availableToday": "Доступно сегодня",
+    "outOfStock": "Нет в наличии",
+    "fewLeft": "Осталось мало",
+    "inStock": "В наличии",
+    "perDay": "в день",
+    "deposit": "Залог",
+    "view": "Посмотреть"
+  },
+  "userMenu": {
+    "orders": "Мои заказы",
+    "receipts": "Чеки",
+    "settings": "Настройки",
+    "logout": "Выйти"
+  },
+  "productGrid": {
+    "EverythingIsLoaded": "Больше нет продуктов для загрузки",
+    "LoadingMoreProducts": "Загрузка дополнительных продуктов",
+    "ErrorLoadingProducts": "Ошибка загрузки продуктов"
+  }
+}
+

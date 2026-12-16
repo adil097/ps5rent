@@ -1,0 +1,40 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+
+# Python and Django
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.sqlite3
+*.sqlite3-*
+/ps-back/staticfiles/
+/ps-back/media/
+/ps-back/local_settings.py
+
+# Frontend build output (see also ps_front/.gitignore)
+node_modules/
+.next/
+*.tsbuildinfo
+
+# Local files
+/agent.md
+/plan.md
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+
+# Unrelated FastAPI service review
+/ps_front/review.md
